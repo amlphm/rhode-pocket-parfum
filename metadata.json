@@ -1,0 +1,6 @@
+{
+  "name": "rhode pocket parfum",
+  "description": "The pocket parfum iPhone case — sleek magnetic dock holding a slim fine fragrance stick. Restrained neutrals, tactile silicone, and three signature scents: skin, sunset, and salt.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
