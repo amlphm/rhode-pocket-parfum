@@ -72,18 +72,18 @@ export const HeroSection: React.FC<HeroSectionProps> = ({
     >
       <div className="max-w-7xl mx-auto px-6 md:px-12 flex flex-col items-center text-center">
         
-        {/* Category Label with Blur-to-Focus reveal */}
+        {/* Welcome Title with Blur-to-Focus reveal */}
         <SensorialReveal delay={0}>
-          <span className="text-[11px] md:text-[12px] font-medium tracking-[0.25em] uppercase text-[#736C63] mb-4 inline-block">
-            INTRODUCING POCKET PARFUM
-          </span>
+          <h1 className="text-5xl sm:text-7xl md:text-8xl lg:text-9xl font-normal text-[#262422] tracking-[-0.035em] max-w-4xl leading-[0.98] mb-3 sm:mb-4 font-editorial">
+            Hi, Honey
+          </h1>
         </SensorialReveal>
 
-        {/* Display Tagline with Blur-to-Focus reveal */}
+        {/* Introducing Sub-heading with Blur-to-Focus reveal */}
         <SensorialReveal delay={0.08}>
-          <h1 className="text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-normal text-[#262422] tracking-[-0.03em] max-w-3xl leading-[1.08] mb-6 font-editorial lowercase">
-            scent in your back pocket.
-          </h1>
+          <span className="text-[11px] sm:text-[13px] md:text-[14px] font-medium tracking-[0.25em] uppercase text-[#736C63] mb-6 inline-block">
+            introducing rhode pocket parfum
+          </span>
         </SensorialReveal>
 
         {/* Minimalist Subtitle */}
