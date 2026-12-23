@@ -1,30 +1,16 @@
-import React, { useState } from 'react';
-import { ArrowRight, Check } from 'lucide-react';
+import React from 'react';
 
 export const Footer: React.FC = () => {
-  const [email, setEmail] = useState('');
-  const [isSubscribed, setIsSubscribed] = useState(false);
-
-  const handleSubscribe = (e: React.FormEvent) => {
-    e.preventDefault();
-    if (!email) return;
-    setIsSubscribed(true);
-    setTimeout(() => {
-      setEmail('');
-      setIsSubscribed(false);
-    }, 4000);
-  };
-
   return (
     <footer 
       id="site-footer"
       className="w-full bg-[#ECE6DC] border-t border-[#DFD7CC] pt-16 md:pt-24 pb-12 px-6 md:px-12 text-[#262422]"
     >
       <div className="max-w-7xl mx-auto">
-        {/* Top Newsletter Grid */}
+        {/* Top Grid */}
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 pb-16 border-b border-[#DFD7CC]">
           
-          {/* Left Column: Brand & Newsletter */}
+          {/* Left Column: Brand & Concept Note */}
           <div className="lg:col-span-6 space-y-6">
             <span 
               className="text-3xl font-medium tracking-tight text-[#262422] block"
@@ -33,32 +19,8 @@ export const Footer: React.FC = () => {
               rhode
             </span>
             <p className="text-sm text-[#5E5851] max-w-md leading-relaxed">
-              be the first to know about pocket parfum drop dates, limited batch restocks, and future formula releases.
+              this is a concept shop designed by Amelie Pham. it is not affiliated with, sponsored by or endorsed by rhode, and nothing here is for sale.
             </p>
-
-            <form onSubmit={handleSubscribe} className="max-w-md space-y-3">
-              <div className="flex gap-2">
-                <input
-                  type="email"
-                  value={email}
-                  onChange={(e) => setEmail(e.target.value)}
-                  placeholder="enter your email"
-                  required
-                  className="flex-1 bg-[#FAF7F2] border border-[#D5CEC4] rounded-full px-5 py-3 text-xs text-[#262422] placeholder:text-[#999] focus:outline-none focus:border-[#262422]"
-                />
-                <button
-                  type="submit"
-                  className="px-6 py-3 rounded-full bg-[#262422] text-[#F6F3EF] hover:bg-[#3E3A35] text-[10px] tracking-[0.2em] uppercase font-medium transition-colors cursor-pointer shrink-0"
-                >
-                  {isSubscribed ? <Check size={14} /> : 'JOIN'}
-                </button>
-              </div>
-              {isSubscribed && (
-                <p className="text-xs text-[#4B5E43] font-medium pl-2">
-                  you are on the early access list.
-                </p>
-              )}
-            </form>
           </div>
 
           {/* Right Column: Links */}
@@ -105,7 +67,7 @@ export const Footer: React.FC = () => {
 
         {/* Bottom Copyright & Legal */}
         <div className="pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-[10px] tracking-[0.15em] uppercase text-[#736C63]">
-          <span>© 2026 rhode. all rights reserved.</span>
+          <span>© 2026 Amelie Pham. unofficial concept.</span>
           <div className="flex space-x-6">
             <a href="#" className="hover:text-[#262422] transition-colors">privacy policy</a>
             <a href="#" className="hover:text-[#262422] transition-colors">terms of service</a>

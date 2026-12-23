@@ -93,10 +93,10 @@ export const CartDrawer: React.FC<CartDrawerProps> = ({
                       <Check size={26} />
                     </div>
                     <h4 className="text-2xl font-normal text-[#262422] font-editorial lowercase">
-                      pre-order reserved.
+                      that’s the end of the demo.
                     </h4>
                     <p className="text-xs text-[#5E5851] max-w-xs mx-auto leading-relaxed">
-                      thank you. your pocket parfum pre-order has been secured and you will receive email dispatch updates.
+                      thank you for trying it. this is a concept by Amelie Pham, so nothing was ordered and nothing was charged.
                     </p>
                   </div>
                 ) : cartItems.length === 0 ? (
@@ -226,7 +226,7 @@ export const CartDrawer: React.FC<CartDrawerProps> = ({
                   </motion.button>
 
                   <p className="text-[10px] text-center text-[#736C63] tracking-[0.1em] uppercase">
-                    SHIPS IN BATCH 01 • CANCEL ANYTIME BEFORE DISPATCH
+                    CONCEPT ONLY • NO PAYMENT IS TAKEN
                   </p>
                 </div>
               )}

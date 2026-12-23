@@ -29,7 +29,7 @@ export const Navbar: React.FC<NavbarProps> = ({
         id="announcement-bar"
         className="bg-[#262422] text-[#ECE6DC] py-2 px-4 text-center text-[10px] md:text-[11px] tracking-[0.25em] uppercase font-medium"
       >
-        <span>POCKET PARFUM — NOW OPEN FOR PRE-ORDER • COMPLIMENTARY US SHIPPING</span>
+        <span>UNOFFICIAL CONCEPT BY AMELIE PHAM • NOTHING HERE IS FOR SALE</span>
       </div>
 
       {/* Main Nav Header */}
